@@ -1,254 +1,210 @@
-# 🌱 NeoGarden Enhanced  
-**Final Project Report (README)**  
+<div align="center">
+
+# 🌱 NeoGarden Enhanced
+
+### AI-Assisted Garden & Landscape Designer
+
+Design smarter outdoor spaces with an interactive canvas, intelligent plant placement, and an enhanced visual experience.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-Runtime-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-Backend-222222?style=flat-square&logo=express)
+![Status](https://img.shields.io/badge/Status-Final%20Submission-228B22?style=flat-square)
+
+[Overview](#overview) · [Features](#features) · [Architecture](#system-architecture) · [Gallery](#project-gallery) · [Installation](#getting-started) · [Team](#team--contributions)
+
+</div>
 
 ---
 
-## 1. Project Title
+## Overview
 
-**Project Name:** NeoGarden Enhanced – AI-Assisted Garden & Landscape Designer  
-**Domain:** Web Application / Interactive Design Tool / AI-Assisted Landscape Planning  
+**NeoGarden Enhanced** is a web-based garden and landscape planning application that combines interactive layout design with algorithm-driven AI assistance. It enables users to define outdoor spaces, explore plant arrangements, and refine designs through an intuitive visual interface.
 
----
+The application is designed for residential gardens, villas, apartment communities, educational campuses, public parks, and institutional landscapes.
 
-## 2. Detailed Description of the Project
+### Project objectives
 
-NeoGarden Enhanced is a **web-based interactive garden and landscape design system** that allows users to design and visualize real-world outdoor spaces such as:
+- Simplify garden and landscape planning through an accessible visual design tool.
+- Reduce manual design effort with intelligent layout suggestions and automatic plant placement.
+- Deliver an engaging user experience through enhanced graphics, smooth animations, and responsive layouts.
+- Establish a modular frontend–backend foundation for future expansion.
 
-- Home gardens and villas  
-- Apartment landscapes and gated communities  
-- College and school campuses  
-- Public parks and institutional layouts  
+## Features
 
-The application is built with a **frontend–backend architecture**:
+| Feature | Description |
+| :--- | :--- |
+| Interactive designer | Define a plot and place landscape elements on a visual design canvas. |
+| Smart design suggestions | Generate suggested arrangements using custom algorithmic logic. |
+| Automatic plant placement | Populate the canvas with suggested plant positions. |
+| Editable layouts | Remove previously placed plants and update the design without reloading. |
+| Expanded plant library | Explore a broader, better-organized collection of plants and trees. |
+| Enhanced graphics | Distinguish plant categories through improved visual representations. |
+| Refined UI/UX | Experience smooth scrolling, transitions, refined panels, and improved responsiveness. |
+| Backend integration | Connect the design interface with server-side plant data and suggestion logic. |
 
-- The **Frontend** provides an interactive design interface where users can:
-  - Define a plot/land area
-  - Place plants, trees, and landscape elements on a grid/canvas
-  - Remove or rearrange elements
-  - View a clean, animated UI with smooth scrolling and transitions
+## Project Gallery
 
-- The **Backend** supports:
-  - Plant library management
-  - AI suggestion logic integration
-  - Handling of future extensions like user design saving, loading, and analytics
+<div align="center">
+  <img src="Screenshot%202026-02-14%20162000.png" alt="NeoGarden project screenshot 1" width="100%" />
+</div>
 
-### Core Objectives
+<table>
+  <tr>
+    <td width="50%"><img src="Screenshot%202026-02-14%20162023.png" alt="NeoGarden screenshot 2" width="100%" /></td>
+    <td width="50%"><img src="Screenshot%202025-11-28%20082739.png" alt="NeoGarden screenshot 3" width="100%" /></td>
+  </tr>
+  <tr>
+    <td><img src="Screenshot%202025-11-28%20082807.png" alt="NeoGarden screenshot 4" width="100%" /></td>
+    <td><img src="Screenshot%202025-11-28%20083129.png" alt="NeoGarden screenshot 5" width="100%" /></td>
+  </tr>
+  <tr>
+    <td><img src="Screenshot%202025-11-28%20083216.png" alt="NeoGarden screenshot 6" width="100%" /></td>
+    <td><img src="Screenshot%202025-11-28%20083146.png" alt="NeoGarden screenshot 7" width="100%" /></td>
+  </tr>
+</table>
 
-1. Provide a **practical, easy-to-use tool** for designing gardens and landscapes.
-2. Integrate **AI assistance** to reduce manual effort and improve design quality.
-3. Offer a visually engaging and smooth user experience with enhanced graphics.
-4. Build a **scalable architecture** so new features (data storage, user accounts, etc.) can be added later.
+## System Architecture
 
----
+NeoGarden follows a client–server architecture, separating the interactive design experience from server-side data and suggestion logic.
 
-## 3. Team Members and Contributions
+```mermaid
+flowchart TD
+    U[User] --> F[Frontend Design Interface]
+    F --> C[Interactive Canvas]
+    F --> L[Plant Library Interface]
+    F <-->|HTTP API| B[Node.js / Express Backend]
+    B --> P[Plant Library Data]
+    B --> A[Smart Suggestion Logic]
+    A --> B
+    B -. Future integration .-> D[(Database)]
+```
 
-**Team Size:** 5 Members  
+### Technology stack
 
-All five members contributed **equally** across all parts of the project.  
-Work was done collaboratively in planning, designing, coding, and testing.
+| Layer | Technology |
+| :--- | :--- |
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Node.js, Express.js |
+| AI assistance | Custom JavaScript / Node.js algorithmic logic |
+| Communication | HTTP APIs |
+| Version control | Git, GitHub |
+| Database | Future extension — MongoDB or MySQL |
 
-| S.No | Name       | Contributions (All Shared Equally) |
-|------|------------|------------------------------------|
-| 1    | Karthik - CS24B011   | Frontend UI & layout, AI logic integration, backend routes, testing, documentation |
-| 2    | Rohan - CS24B007     | Frontend components, API design, AI suggestion flow, plant library updates, bug fixing |
-| 3    | Thrinesh - CS24B017   | Plant & tree data modeling, UI enhancements, backend integration, feature validation |
-| 4    | Harshith  -CS24B019 | Canvas interactions, plant placement & removal mechanics, performance tuning, testing |
-| 5    | Santosh  - CS24B050  | Smooth animations, graphics enhancement, frontend–backend connectivity, report preparation |
+The AI assistance described here is based on custom algorithmic logic; an external AI model or trained machine-learning system is not specified.
 
-> **Note:**  
-> Every feature (frontend, backend, AI, testing, documentation) was completed as a **team effort**.  
-> No feature was implemented by a single person only; all five members worked together and shared equal responsibility.
+### Repository structure
 
----
+```text
+NeoGarden-Enhanced/
+├── frontend/       # Client-side interface and design interactions
+├── backend/        # Server-side APIs and application logic
+├── README.md       # Project documentation
+└── ...             # Project assets and configuration
+```
 
-## 4. Features Completed up to Release 1
+## Getting Started
 
-This section lists the features that were **completed for Release 1**.
+### Prerequisites
 
-### 4.1 Functional Features – Release 1
+Install [Node.js](https://nodejs.org/), npm (included with Node.js), and [Git](https://git-scm.com/).
 
-1. **Introduction / Landing Page**
-   - Describes what NeoGarden is.
-   - Includes an explanation of the purpose and usage.
-   - Provides a clear **“Design Now”** button to enter the designer.
-
-2. **Garden Designer Canvas (Basic Version)**
-   - Grid-based or layout-based design area.
-   - Users can place plants on specific positions.
-   - Basic interaction support like clicking and placing elements.
-
-3. **Basic Plant Library**
-   - List of initial plants available for placement.
-   - Each plant has a name and a basic icon/graphic representation.
-
-4. **Basic UI & Scroll Experience**
-   - Smooth scrolling between sections (Introduction → Designer).
-   - Clean arrangement of sections, panels, and canvas.
-
-5. **Frontend and Backend Setup**
-   - Project structure created for:
-     - `frontend/` – client-side code  
-     - `backend/` – server-side code
-   - Initial API endpoints and communication logic prepared for plant-related actions and future expandability.
-
----
-
-## 5. Additional Features Completed for Final Submission
-
-After the Release 1 submission, **additional features and enhancements** were implemented.  
-If no features were added after Release 1 we would mention **NIL**, but in this project several important additions were made.
-
-### 5.1 New Features & Enhancements (Final Submission)
-
-1. **AI Enhancement – Smart Design Suggestions & Auto Plant Placement**
-   - An **AI-based logic module** was integrated.
-   - AI can:
-     - Suggest design models/arrangements.
-     - Automatically place plants in suitable positions on the canvas.
-     - Assist users in quickly generating a good-looking layout without starting from scratch.
-
-2. **Plant Removal Feature**
-   - Users can **remove/delete plants** that were placed earlier.
-   - Makes the design process fully editable and flexible.
-   - Supports:
-     - Clicking on plants and removing them.
-     - Updating the layout dynamically without page reload.
-
-3. **Enhanced Plant Library**
-   - Plant library has been **expanded and improved**:
-     - More plant types added.
-     - Better organization and categorization.
-     - Better support for future metadata (height, type, etc. if needed).
-
-4. **Enhanced Tree & Plant Graphics**
-   - Visual quality significantly improved:
-     - More detailed icons/graphics for trees and plants.
-     - Better distinction between different plant categories.
-   - Helps users visualize final designs more realistically.
-
-5. **Overall UI/UX Enhancement**
-   - Smoother animations.
-   - Refined panel design and layout.
-   - Better responsiveness and consistency across sections.
-   - Improved color usage, spacing, and typography.
-
-6. **Fully Working Frontend–Backend Flow**
-   - Frontend now properly communicates with backend routes.
-   - Designed so that AI suggestions and plant data can be processed via the backend.
-   - Optimized for future extensions (like saving/loading designs).
-
-> **Summary:**  
-> Release 1 Features ✅ + Additional Final Features ✅  
-> No unimplemented planned features → **NIL (No Pending Features)**  
-
----
-
-## 6. System Architecture (High Level)
-
-### 6.1 Architecture Overview
-
-- **Client (Frontend)**  
-  - Renders the UI in the browser.  
-  - Handles:
-    - Layout rendering  
-    - User interactions (place/remove plants)  
-    - Calling AI suggestion features  
-    - Communicating with backend via HTTP APIs  
-
-- **Server (Backend)**  
-  - `Node.js`/`Express`-based server.  
-  - Responsible for:
-    - Serving data for the plant library  
-    - Hosting endpoints for AI suggestion requests  
-    - Providing a structure for future database connectivity  
-
----
-
-## 7. Technology Stack
-
-| Layer        | Technologies Used                    |
-|-------------|---------------------------------------|
-| Frontend    | HTML, CSS, JavaScript (and related UI code) |
-| Backend     | Node.js, Express.js                  |
-| AI Logic    | Custom algorithmic logic (in JS/Node) |
-| Versioning  | Git & GitHub                         |
-| Future DB   | (Planned) Can be extended to MongoDB/MySQL etc. |
-
----
-## Snapshots Of the Project
-![Alt Text](Screenshot%202026-02-14%20162000.png)
-![Alt Text](Screenshot%202026-02-14%20162023.png)
-![Alt Text](Screenshot%202025-11-28%20082739.png)
-![Alt Text](Screenshot%202025-11-28%20082807.png)
-![Alt Text](Screenshot%202025-11-28%20083129.png)
-![Alt Text](Screenshot%202025-11-28%20083216.png)
-![Alt Text](Screenshot%202025-11-28%20083146.png)
-
-
-
-
-## 8. How to Run the Project
-
-> The project is designed with a **frontend** and **backend**.  
-> Run both for full functionality.
-
-### 8.1 Prerequisites
-
-- Node.js installed  
-- npm installed  
-
----
-
-### 8.2 Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/karthikgoud24/NeoGarden-Enhanced.git
 cd NeoGarden-Enhanced
-Backend Setup & Run
-Navigate to the backend folder
+```
 
-Bash
+### 2. Start the backend
 
+In your first terminal, run:
+
+```bash
 cd backend
-Install dependencies
-
-Bash
-
 npm install
-Start the backend server
-
-Bash
-
 npm start
-Backend runs on:
+```
 
-http://localhost:5000
-➡️ If you see “Backend Running Successfully! 🚀” in browser or terminal, backend is working.
+Expected backend address: **http://localhost:5000**
 
-🌐 Frontend Setup & Run
-Open a NEW terminal window (The Backend should keep running in the first terminal)
+Keep this terminal running while using the application.
 
-Navigate to the frontend folder
+### 3. Start the frontend
 
-Bash
+Open a second terminal from the repository root:
 
+```bash
 cd frontend
-If dependencies exist, install them:
-
-Bash
-
-npm install    # Only needed for dev server/project builds
-Run frontend (choose based on configuration)
-
-Bash
-
+npm install
 npm start
-or
+```
 
-Bash
+If the frontend uses a development script instead, run:
 
+```bash
 npm run dev
-Frontend typically runs at:
+```
 
-http://localhost:3000
+Expected frontend address: **http://localhost:3000** (or the address printed in the terminal).
+
+> Frontend commands depend on the scripts defined in `frontend/package.json`. Use `npm run` to list available scripts. If the frontend is configured as a static site, a local static server may be required instead.
+
+### 4. Design your garden
+
+1. Open the frontend in your browser.
+2. Select **Design Now** to enter the designer.
+3. Define your plot and choose plants from the library.
+4. Place plants manually or use smart design suggestions.
+5. Refine the arrangement by removing unwanted elements.
+
+## Release History
+
+| Capability | Release 1 | Final submission |
+| :--- | :---: | :---: |
+| Landing page and designer navigation | ✅ | ✅ |
+| Basic design canvas and plant placement | ✅ | ✅ |
+| Initial plant library | ✅ | Enhanced |
+| Basic scrolling and UI | ✅ | Enhanced |
+| Frontend–backend foundation | ✅ | Integrated |
+| Smart suggestions and auto placement | — | ✅ |
+| Plant removal | — | ✅ |
+| Enhanced tree and plant graphics | — | ✅ |
+| Refined animations and responsiveness | — | ✅ |
+
+**Final submission status:** All planned submission features are reported as completed. No pending submission features (NIL).
+
+## Team & Contributions
+
+This project was developed collaboratively by five team members. All members contributed equally across planning, implementation, integration, testing, and documentation. The areas below highlight individual participation without implying exclusive ownership.
+
+| Team member | Roll number | Contribution areas |
+| :--- | :--- | :--- |
+| Karthik | CS24B011 | Frontend layout, AI integration, backend routes, testing, documentation |
+| Rohan | CS24B007 | Frontend components, API design, suggestion flow, plant library, bug fixes |
+| Thrinesh | CS24B017 | Plant data modeling, UI enhancements, backend integration, validation |
+| Harshith | CS24B019 | Canvas interactions, placement and removal, performance, testing |
+| Santosh | CS24B050 | Animations, graphics, frontend–backend connectivity, report preparation |
+
+## Future Scope
+
+The following are potential extensions beyond the completed submission scope:
+
+- Persistent design saving and loading.
+- User accounts and personalized design collections.
+- Database-backed plant metadata and design storage.
+- Design analytics and more advanced recommendation algorithms.
+
+## Conclusion
+
+NeoGarden Enhanced brings together interactive landscape planning, intelligent design assistance, and an improved visual interface in a modular web application. The final submission builds on the initial release with automatic plant placement, editable layouts, an expanded plant library, and integrated frontend–backend functionality.
+
+---
+
+<div align="center">
+
+**NeoGarden Enhanced** · Designed and developed collaboratively
+
+[View Repository](https://github.com/karthikgoud24/NeoGarden-Enhanced)
+
+</div>
